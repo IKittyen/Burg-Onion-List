@@ -112,16 +112,19 @@ export default {
                         Have the audio of the game in the video
                     </p>
                     <p>
-                        The recording must have a previous attempt and entire death animation shown before the completion, unless the completion is on the first attempt.
+                        The recording must show you hitting the flag to start the run
                     </p>
                     <p>
-                        The recording must also show the player hit the endwall, or the completion will be invalidated.
+                        The recording must also show the player on the end image, just getting to time 0 does not count.
                     </p>
                     <p>
-                        Do not use bugs routes (going out of the screen/right clicking to "teleport" is okay)
+                        Do not use bugs routes (going out of the screen and coming back in or right clicking to "teleport" is okay)
                     </p>
                     <p>
                         Do not use easy modes, only a record of the unmodified level qualifies
+                    </p>
+                     <p>
+                        Do not use Turbowarp
                     </p>
                 </div>
             </div>

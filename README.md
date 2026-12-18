@@ -1,4 +1,4 @@
-# Welcome to the Geometry Dash Shitty List template!
+# Welcome to the Geometry Dash Crappy List template!
 
 # FAQ
 
